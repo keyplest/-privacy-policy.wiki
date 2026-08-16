@@ -77,9 +77,9 @@ The Application does not request access to contacts, photos, the camera, microph
 
 Cloud authentication and leaderboard data are retained while the account is active or while reasonably necessary to provide the leaderboard, protect the service, meet legal obligations, and resolve disputes.
 
-The in-app **Delete Account** function deletes the current Supabase Auth account and associated leaderboard rows for Ducky Ducky and participating Keyple games that use the same shared account. After deletion, the Application immediately creates a new anonymous account so that the game can continue to operate.
+Users who have linked a Google or Apple account can use the in-app **Delete Account** function. It deletes the current Supabase Auth account and associated leaderboard rows for Ducky Ducky and participating Keyple games that use the same shared account. After deletion, the Application immediately creates a new anonymous account so that the game can continue to operate.
 
-Signing out creates a new anonymous session but does not by itself delete the previous account or its leaderboard data. Uninstalling the Application deletes locally stored settings and scores from the device but does not automatically delete cloud authentication or leaderboard records. Use **Delete Account** before uninstalling if you want the current cloud account deleted.
+Signing out creates a new anonymous session but does not by itself delete the previous account or its leaderboard data. Uninstalling the Application deletes locally stored settings and scores from the device but does not automatically delete cloud authentication or leaderboard records. Linked users can use **Delete Account** before uninstalling. Anonymous users, users who cannot access the Application, and users requesting review of a legacy leaderboard record can request deletion by emailing keypeopleofficial@gmail.com. Include the app name, platform, nickname, approximate last-use date, and any information that can help identify the record. We may request reasonable verification before deleting a record.
 
 Leaderboard rows created by earlier versions using Firebase user identifiers are preserved as legacy, read-only ranking records during the service transition. New Supabase users cannot claim or modify those rows. Because a legacy row may not be automatically linkable to a current Supabase account, contact us if you want us to review a legacy-record deletion request. We may request reasonable information to verify the request.
 
@@ -92,7 +92,8 @@ Advertising providers retain information according to their own policies.
 Depending on your location, you may have rights to request access to, correction of, deletion of, restriction of, or objection to the processing of your personal information. You may:
 
 - Continue using the Application with an anonymous account without linking Google or Apple
-- Delete a linked or anonymous account using the in-app **Delete Account** option
+- Delete a Google- or Apple-linked account using the in-app **Delete Account** option
+- Request deletion of an anonymous account or a legacy leaderboard record by emailing keypeopleofficial@gmail.com
 - Manage personalized advertising or tracking through consent prompts and device settings
 - Contact us regarding access, correction, deletion, or a legacy leaderboard record
 
@@ -200,9 +201,9 @@ iOS에서는 추적에 광고 식별자를 사용하기 전에 앱 추적 투명
 
 클라우드 인증 및 랭킹 데이터는 계정이 활성화된 기간 또는 랭킹 제공, 서비스 보호, 법적 의무 준수 및 분쟁 해결에 합리적으로 필요한 기간 동안 보관합니다.
 
-앱 내 **계정 삭제** 기능을 사용하면 현재 Supabase Auth 계정과 동일한 공유 계정을 사용하는 Ducky Ducky 및 참여 Keyple 게임의 관련 랭킹 행이 삭제됩니다. 삭제 후에도 앱을 계속 사용할 수 있도록 새로운 익명 계정이 즉시 생성됩니다.
+Google 또는 Apple 계정을 연결한 사용자는 앱 내 **계정 삭제** 기능을 사용할 수 있습니다. 이 기능을 사용하면 현재 Supabase Auth 계정과 동일한 공유 계정을 사용하는 Ducky Ducky 및 참여 Keyple 게임의 관련 랭킹 행이 삭제됩니다. 삭제 후에도 앱을 계속 사용할 수 있도록 새로운 익명 계정이 즉시 생성됩니다.
 
-로그아웃하면 새로운 익명 세션이 생성되지만, 로그아웃만으로 이전 계정이나 랭킹 데이터가 삭제되지는 않습니다. 앱을 삭제하면 기기에 저장된 설정과 점수는 삭제되지만, 클라우드 인증 계정이나 랭킹 기록은 자동으로 삭제되지 않습니다. 현재 클라우드 계정까지 삭제하려면 앱을 제거하기 전에 **계정 삭제**를 사용해 주시기 바랍니다.
+로그아웃하면 새로운 익명 세션이 생성되지만, 로그아웃만으로 이전 계정이나 랭킹 데이터가 삭제되지는 않습니다. 앱을 삭제하면 기기에 저장된 설정과 점수는 삭제되지만, 클라우드 인증 계정이나 랭킹 기록은 자동으로 삭제되지 않습니다. 연결 계정 사용자는 앱을 제거하기 전에 **계정 삭제**를 사용할 수 있습니다. 익명 계정을 사용 중이거나 앱에 접근할 수 없거나 레거시 랭킹 기록의 삭제 검토를 원하는 경우 keypeopleofficial@gmail.com으로 문의해 주세요. 앱 이름, 플랫폼, 닉네임, 대략적인 마지막 이용일 및 기록 확인에 도움이 되는 정보를 보내 주시면 됩니다. 기록 삭제 전에 합리적인 본인 또는 기록 소유 확인을 요청할 수 있습니다.
 
 이전 버전에서 Firebase 사용자 식별자로 생성된 랭킹 행은 서비스 전환 기간 동안 읽기 전용 레거시 기록으로 보존됩니다. 새로운 Supabase 사용자는 해당 기록을 소유하거나 수정할 수 없습니다. 레거시 기록은 현재 Supabase 계정과 자동으로 연결되지 않을 수 있으므로 삭제 검토를 원하면 문의해 주시기 바랍니다. 요청 확인을 위해 합리적인 범위의 정보를 요청할 수 있습니다.
 
@@ -215,7 +216,8 @@ iOS에서는 추적에 광고 식별자를 사용하기 전에 앱 추적 투명
 지역에 따라 이용자는 개인정보에 대한 열람, 정정, 삭제, 처리 제한 또는 처리 반대를 요청할 권리가 있을 수 있습니다. 이용자는 다음과 같은 선택을 할 수 있습니다.
 
 - Google 또는 Apple 계정을 연결하지 않고 익명 계정으로 앱 계속 이용
-- 앱 내 **계정 삭제**를 사용하여 연결 계정 또는 익명 계정 삭제
+- 앱 내 **계정 삭제**를 사용하여 Google 또는 Apple 연결 계정 삭제
+- keypeopleofficial@gmail.com으로 익명 계정 또는 레거시 랭킹 기록 삭제 요청
 - 동의 화면과 기기 설정에서 맞춤형 광고 또는 추적 선택 관리
 - 개인정보 열람·정정·삭제 또는 레거시 랭킹 기록에 관해 문의
 
